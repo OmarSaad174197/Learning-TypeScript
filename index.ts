@@ -1,6 +1,7 @@
-function add(num:number,num2:number):number{
-  return num+num2;
+function multiply(num1: number, num2: number, num3: number): number {
+    return num1 * num2 * num3;
 }
-console.log(`The Result is  ${add(5,6)}`);
 
+let result = multiply(2, 3, 4);
 
+console.log(result);
