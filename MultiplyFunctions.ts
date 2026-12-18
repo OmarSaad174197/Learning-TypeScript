@@ -4,4 +4,4 @@ function Multiply(numOne: number, numTwo: number): number
 }
 
 
-console.log(`5 * 10 = ${Multiply(5, 10)}` ); // Output: 50
+console.log("5 * 10 = ${Multiply(5, 10)}"); // Output: 50

@@ -4,4 +4,4 @@ function Add(numOne: number, numTwo: number): number
 }
 
 
-console.log(`5 + 10 = ${Add(5, 10)}` ); // Output: 15
+console.log("5 + 10 = ${Add(5, 10)}"); // Output: 15
